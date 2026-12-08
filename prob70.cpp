@@ -10,8 +10,8 @@ void reverce(int arr[], int size, int start, int end){
 }
 
 int main(){
-    int arr[] = {1, 2, 3, 4, 5};
-    int size = 5;
+    int arr[] = {1, 2, 4, 5};
+    int size = 4;
     int start = 0;
     int end = size-1;
 
@@ -40,4 +40,4 @@ int main(){
 // output :
 
 // The Reversed array will be : 
-// 5       4       3       2   
+// 5       4       2       1 
