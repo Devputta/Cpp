@@ -2,6 +2,8 @@
 using namespace std;
 
 
+// for leaner search time complexity will be O(n) alwayes 
+
 int main(){
     int arr[] = { 4, 2, 7, 8, 1, 2, 4};
     int size = 7;
