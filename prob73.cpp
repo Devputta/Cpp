@@ -5,7 +5,23 @@ void sp(int arr[], int size){
     int max = INT_MIN;
     int min = INT_MAX;
 
-    swap(arr[min], arr[max]);
+    int maxindex = -1;
+    int minindex = -1;
+
+    for(int i = 0; i < size; i++){
+        
+        if(arr[i] > max){
+            max = arr[i];
+            maxindex = i;
+        }
+        if(arr[i] < min){
+            min = arr[i];
+            minindex = i;
+        }
+    }
+    cout << endl;
+
+    swap(arr[minindex], arr[maxindex]);
 
     cout << "swaping max and min" << endl;
 
@@ -36,3 +52,27 @@ int main(){
 
     return 0;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// output :
+
+
+
+// Normal array
+// 1       3       6       9       10      20
+
+// swaping max and min
+// 20      3       6       9       10      1
