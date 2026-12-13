@@ -6,8 +6,8 @@ int main(){
     vector<int> vec = {'A','B','C','D','F'}; 
 
 
-    for(char i : vec){ // this is called for each here i is not a index but here value 
-        cout << i << endl;
+    for(char val : vec){ // this is called for each here i is not a index but here value 
+        cout << val << endl;
     }
 
     return 0;
@@ -29,10 +29,8 @@ int main(){
 
 // output :
 
-
-// Size  :24
-// 0
-// 0
-// 0
-// 0
-// 0
+// A
+// B
+// C
+// D
+// F
