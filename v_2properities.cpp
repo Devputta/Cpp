@@ -5,8 +5,8 @@ using namespace std;
 int main(){
     vector<int> vec;
 
-    cout <<"Before adding eliments : vector size : "<< vec.size() << endl;
-    cout <<"Before adding eliments : vector capacity : "<< vec.capacity() << endl;
+    cout <<"Before adding eliments : vector size : "<< vec.size() << endl; // it tells how much eliments had be pushed 
+    cout <<"Before adding eliments : vector capacity : "<< vec.capacity() << endl; // how much space it has and when ever we push back the capacity will be double *2
 
     vec.push_back(20);
     vec.push_back(30);
