@@ -13,7 +13,7 @@ int lsearch(vector<int> vec, int target){
 
 int main(){
     vector<int> vec = {1,3,5,2,4,3};
-    int target = 2;
+    int target = 0;
 
     int result = lsearch(vec, target);
 
@@ -41,3 +41,6 @@ int main(){
 // output :
 
 // The target found at : 3
+
+
+// Not found 
