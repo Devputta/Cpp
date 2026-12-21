@@ -1,0 +1,1 @@
+Here are both free resources: automation roadmap https://www.sreenidhirajakrishnan.com/roadmap and 45-day calendar https://www.sreenidhirajakrishnan.com/manual-to-automation
